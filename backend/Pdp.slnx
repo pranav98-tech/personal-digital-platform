@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Pdp.Api/Pdp.Api.csproj" />
+    <Project Path="src/Pdp.Application/Pdp.Application.csproj" />
+    <Project Path="src/Pdp.Domain/Pdp.Domain.csproj" />
+    <Project Path="src/Pdp.Infrastructure/Pdp.Infrastructure.csproj" />
+  </Folder>
+</Solution>
